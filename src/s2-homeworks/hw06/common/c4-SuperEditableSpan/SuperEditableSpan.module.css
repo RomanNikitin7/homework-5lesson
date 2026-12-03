@@ -1,11 +1,25 @@
 .spanBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 38px; /* высота как у инпута, чтобы кнопки не прыгали при переключении */
 }
 
 .span {
+    font-size: 16px;
+    color: #0080ff;
+    cursor: pointer;
+    user-select: none; /* чтобы двойной клик не выделял текст */
 }
 
-.input {
+/* input.input — повышенная специфичность, чтобы перебить ширину из SuperInputText */
+input.input {
+    width: 300px;
+    height: 38px;
+    font-size: 16px;
 }
 
 .pen {
+    width: 24px;
+    height: 24px;
 }

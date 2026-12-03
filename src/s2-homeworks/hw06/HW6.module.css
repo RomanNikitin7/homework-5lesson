@@ -1,5 +1,13 @@
-.buttonsContainer {
+.editableSpanContainer {
+    margin-bottom: 24px;
 }
 
-.editableSpanContainer {
+.buttonsContainer {
+    display: flex;
+    gap: 24px;
+}
+
+.buttonsContainer button {
+    min-width: 124px;
+    height: 32px;
 }
